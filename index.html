@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu Kedai Kopi Senja</title>
+  <meta name="description" content="Menu Kedai Kopi Senja dengan 3 rekomendasi sesuai cuaca hari ini." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">Selamat datang di</p>
+    <h1>Kedai Kopi Senja</h1>
+    <p class="tagline">Secangkir cerita, sesuai cuaca hari ini.</p>
+  </header>
+
+  <main>
+    <!-- Cuaca -->
+    <section class="cuaca" aria-live="polite">
+      <div class="cuaca-info">
+        <span id="cuaca-ikon" class="cuaca-ikon">⏳</span>
+        <div>
+          <p id="cuaca-judul" class="cuaca-judul">Mengecek cuaca…</p>
+          <p id="cuaca-detail" class="cuaca-detail">Mohon izinkan akses lokasi untuk cuaca yang akurat.</p>
+        </div>
+      </div>
+
+      <div class="pilih-cuaca">
+        <p>Atau pilih cuaca sendiri:</p>
+        <div id="tombol-cuaca" class="tombol-grup" role="group" aria-label="Pilih cuaca"></div>
+      </div>
+    </section>
+
+    <!-- Rekomendasi -->
+    <section class="rekomendasi">
+      <h2>3 Rekomendasi Untukmu</h2>
+      <p id="rekomendasi-pesan" class="sub"></p>
+      <div id="rekomendasi-list" class="kartu-grid"></div>
+    </section>
+
+    <!-- Menu lengkap -->
+    <section class="menu-lengkap">
+      <h2>Menu Lengkap</h2>
+      <div id="menu-list"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Data cuaca: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>.
+       Menu &amp; harga adalah <strong>data contoh (dummy)</strong>.</p>
+  </footer>
+
+  <script src="js/menu.js"></script>
+  <script src="js/recommend.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

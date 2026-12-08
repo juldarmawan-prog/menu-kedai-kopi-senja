@@ -1,0 +1,10 @@
+{
+  "name": "menu-kedai-kopi-senja",
+  "version": "1.0.0",
+  "description": "Menu Kedai Kopi Senja dengan 3 rekomendasi berdasarkan cuaca (data menu dummy).",
+  "private": true,
+  "scripts": {
+    "start": "npx --yes serve -l 8080 .",
+    "test": "node --test tests/recommend.test.js"
+  }
+}
